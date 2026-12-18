@@ -22,8 +22,5 @@ I'm currently organizing and documenting my academic and personal projects, incl
 - PicturePlots: AI Storytelling App
 - World Happiness Analysis
 
-## 📫 Connect With Me
+[Connect with me on LinkedIn](https://www.linkedin.com/in/cheritha-kondru-zvqjn/)
 
-[LinkedIn](https://www.linkedin.com/in/cheritha-kondru-zvqjn/)
-: ...
--->
