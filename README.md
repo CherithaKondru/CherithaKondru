@@ -5,6 +5,8 @@
 
 I'm interested in machine learning, software development, statistical analysis, and quantitative research. I enjoy exploring how data, algorithms, and technology can be used to solve practical problems.
 
+[Connect with me on LinkedIn](https://www.linkedin.com/in/cheritha-kondru-zvqjn/)
+
 ## 🛠️ Technical Skills
 
 - **Languages:** Python, SQL, R, C++
@@ -22,5 +24,17 @@ I'm currently organizing and documenting my academic and personal projects, incl
 - PicturePlots: AI Storytelling App
 - World Happiness Analysis
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/cheritha-kondru-zvqjn/)
+## Research Publication
+
+### Comparative Analysis of Machine Learning Models in Autism Spectrum Disorder Identification
+
+**Authors:** Cheritha Kondru, Abhinav Jayakumar, S. Sarath  
+**Published in:** *ICT Systems and Sustainability*, Springer Nature (2025)  
+**Conference:** ICT4SD 2024  
+**Pages:** 285–297
+
+This research compares machine learning classification approaches for identifying autism spectrum disorder using screening data, examining model performance across different participant groups.
+
+**[Read the publication on Springer Nature](https://doi.org/10.1007/978-981-97-8526-1_22)**
+
 
